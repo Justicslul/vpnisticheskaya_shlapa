@@ -12,3 +12,27 @@
 @media(max-width:600px){.md-header__inner{height:3.35rem}.md-header a.md-logo{gap:.55rem;height:3.1rem;padding-right:.15rem}.md-header a.md-logo .justics-logo-art{width:44px;height:44px;flex-basis:44px}.md-header a.md-logo .justics-wordmark{font-size:25px;letter-spacing:.14em}}
 .md-header__inner{height:3.6rem}
 @font-face{font-family:"Pirata One";src:url("../assets/fonts/PirataOne-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+
+/* Theme-aware landscape wallpaper and glass-like reading surfaces. */
+:root{--nl-page-overlay:rgba(23,23,29,.22);--nl-top-opacity:.84;--nl-card-opacity:.82;--nl-top-surface:rgba(34,33,43,var(--nl-top-opacity));--nl-card-surface:rgba(34,33,43,var(--nl-card-opacity))}
+[data-md-color-scheme=default]{--nl-top-surface:rgba(250,249,253,var(--nl-top-opacity));--nl-card-surface:rgba(250,249,253,var(--nl-card-opacity));--md-default-fg-color:#302c3d;--md-default-fg-color--light:#514d5f;--md-default-fg-color--lighter:#6b6876;--md-typeset-color:#302c3d;--md-typeset-a-color:#6849ae;--md-code-fg-color:#302c3d;--md-code-bg-color:rgba(255,255,255,.84);--md-typeset-table-color:#302c3d22}
+.wallpaper-bg{z-index:0;isolation:isolate;opacity:1;filter:none;background-repeat:no-repeat;background-size:cover;pointer-events:none}
+.wallpaper-bg::after{content:"";position:absolute;inset:0;background:rgba(15,13,22,var(--wall-dim,0));pointer-events:none}
+.md-container{position:relative;z-index:1;background-color:var(--nl-page-overlay)!important}
+.md-main,.md-content,.md-sidebar--primary .md-sidebar__scrollwrap,.md-sidebar--primary .md-nav{background:transparent!important}
+.md-header,.md-tabs{background:var(--nl-top-surface)!important;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.md-typeset .admonition,.md-typeset details,.md-typeset blockquote,.md-typeset table:not([class]),.md-typeset pre{background-color:var(--nl-card-surface);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.md-typeset pre>code{background:transparent}
+.md-typeset table:not([class]) th{background-color:var(--nl-card-surface)}
+.appearance-panel{backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+[data-md-color-scheme=default] .md-header,[data-md-color-scheme=default] .md-tabs{color:var(--md-default-fg-color)}
+[data-md-color-scheme=default] .md-header .md-icon svg{fill:currentColor}
+[data-md-color-scheme=default] .md-header a.md-logo .justics-wordmark{color:#302c3d}
+[data-md-color-scheme=default] .md-typeset{--md-typeset-color:#302c3d;--md-default-fg-color:#302c3d;color:#302c3d!important}
+[data-md-color-scheme=default] .md-typeset h1,[data-md-color-scheme=default] .md-typeset h2,[data-md-color-scheme=default] .md-typeset h3,[data-md-color-scheme=default] .md-typeset h4,[data-md-color-scheme=default] .md-typeset p,[data-md-color-scheme=default] .md-typeset li,[data-md-color-scheme=default] .md-typeset th,[data-md-color-scheme=default] .md-typeset td,[data-md-color-scheme=default] .md-typeset strong{color:#302c3d}
+[data-md-color-scheme=default] .md-typeset a:not(.glossary-term){color:#6849ae}
+[data-md-color-scheme=default] .md-sidebar{color:#302c3d}
+[data-md-color-scheme=default] .md-sidebar .md-nav__link,[data-md-color-scheme=default] .md-sidebar .md-nav__item{color:#302c3d}
+[data-md-color-scheme=default] .nl-intro{background:linear-gradient(120deg,rgba(250,249,253,.86),rgba(247,245,251,.82)),url('../assets/images/radiant-forest.webp') center/cover}
+[data-md-color-scheme=default] .nl-intro h2{color:#302c3d}
+[data-md-color-scheme=default] .nl-intro p{color:#565261}

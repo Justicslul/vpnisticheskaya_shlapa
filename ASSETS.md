@@ -8,3 +8,8 @@
 
 - `docs/assets/images/justics-drow-logo.webp` — квадратный фрагмент предоставленного владельцем сайта изображения с Траксой, кадрированный крупнее вокруг лица; исходный арт не перерисовывался, файл оптимизирован для шапки (256 × 256, WebP).
 - `docs/assets/fonts/PirataOne-Regular.ttf` — Pirata One, локальный шрифт с засечками в стиле blackletter для текстового wordmark JUSTICS. Источник: [Google Fonts, каталог Pirata One](https://github.com/google/fonts/tree/main/ofl/pirataone). Лицензия SIL Open Font License 1.1 прилагается в `docs/assets/fonts/OFL-Pirata-One.txt`.
+
+## Фоновые изображения тем
+
+- `docs/assets/images/graphite-purple-sunset.webp` — исходная панорама фиолетового заката и горных хребтов предоставлена владельцем проекта; сохранена локально и оптимизирована для WebP (1680 × 944, quality 90).
+- `docs/assets/images/lavender-light-coast.webp` — улучшенная светлая версия побережья из предоставленного владельцем исходника; композиция сохранена, освещение и читаемость деталей скорректированы генератором изображений, затем файл оптимизирован для WebP (1680 × 944, quality 90). Это не внешний игровой ассет.
