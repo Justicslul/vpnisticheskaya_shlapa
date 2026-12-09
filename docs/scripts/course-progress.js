@@ -1,12 +1,11 @@
 (() => {
   const script = document.querySelector('script[src*="course-progress.js"]');
-  if (!script || !location.pathname.includes('/course/')) return;
+  if (!script) return;
   const key = 'network-lab-course-progress-v1';
   let done = {};
   try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch {}
-  const content = document.querySelector('.md-content');
-  if (!content) return;
   let renderedPath = '';
+  let renderedContent = null;
 
   const renderDashboard = () => {
     const dashboard = document.querySelector('[data-course-progress]');
@@ -16,10 +15,18 @@
   };
 
   const render = () => {
+    if (!location.pathname.includes('/course/')) {
+      renderedContent = null;
+      renderedPath = location.pathname;
+      return;
+    }
+    const content = document.querySelector('.md-content');
+    if (!content) return;
     renderDashboard();
     const path = location.pathname;
-    if (path === renderedPath) return;
+    if (path === renderedPath && content === renderedContent) return;
     renderedPath = path;
+    renderedContent = content;
     const id = path.replace(/\/$/, '').split('/').slice(-1)[0];
     const old = content.querySelector('.course-progress');
     if (old) old.remove();
@@ -42,11 +49,11 @@
   };
 
   render();
-  new MutationObserver(render).observe(content, {childList:true, subtree:true});
+  new MutationObserver(render).observe(document.body, {childList:true, subtree:true});
   addEventListener('storage', () => {
     try { done = JSON.parse(localStorage.getItem(key) || '{}'); } catch { done = {}; }
     const id = location.pathname.replace(/\/$/, '').split('/').slice(-1)[0];
-    const checkbox = content.querySelector('.course-progress input');
+    const checkbox = document.querySelector('.md-content .course-progress input');
     if (checkbox) checkbox.checked = !!done[id];
     renderDashboard();
   });
