@@ -1,6 +1,6 @@
 categories:
   - name: Сетевые основы
-    terms: [ip, dns, vps, ssh, tcp, udp, port, tls]
+    terms: [ip, dns, vps, ssh, tcp, udp, port, tls, http]
   - name: Linux
     terms: [linux, ssh]
   - name: Docker
@@ -24,6 +24,14 @@ terms:
     example: Перед применением инструкций проверяйте дистрибутив и его версию.
     related: [ssh, docker, vps]
     links: [{label: Официальная документация ядра Linux, url: https://docs.kernel.org/}]
+  http:
+    title: HTTP
+    aliases: [HTTP-запрос, веб-запрос]
+    simple: Протокол, по которому веб-клиент запрашивает ресурсы у веб-службы и получает ответы.
+    technical: Hypertext Transfer Protocol задаёт семантику запросов и ответов, включая методы, поля заголовков и коды состояния. HTTP сам по себе не шифрует соединение; HTTPS использует HTTP поверх защищённого TLS-соединения.
+    example: Браузер отправляет HTTP GET-запрос пути, а служба отвечает статусом и содержимым.
+    related: [tls, dns, cdn]
+    links: [{label: RFC 9110 — HTTP Semantics, url: https://www.rfc-editor.org/rfc/rfc9110}, {label: MDN — HTTP Overview, url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview}]
   ip:
     title: IP
     aliases: [IP-адрес, IP-адреса]

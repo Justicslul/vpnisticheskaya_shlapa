@@ -1,6 +1,7 @@
 """Generate glossary pages and the shared browser data from data/glossary.yml."""
 from pathlib import Path
 import json
+import posixpath
 import re
 import yaml
 
@@ -57,7 +58,7 @@ payload = {"categories": DATA["categories"], "terms": TERMS}
 (DOCS / "assets" / "glossary.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
 
 # Explicit inline syntax: [[term:IP]]; leave normal Markdown untouched.
-pattern = re.compile(r"\[\[term:([a-z0-9_-]+)\]\]", re.IGNORECASE)
+pattern = re.compile(r"\[\[term:([a-z0-9_-]+)(?:\|([^\]]+))?\]\]", re.IGNORECASE)
 for path in DOCS.rglob("*.md"):
     if path.parent == pages or path.name == "glossary.md":
         continue
@@ -67,7 +68,10 @@ for path in DOCS.rglob("*.md"):
         term = TERMS.get(slug)
         if not term:
             raise ValueError(f"Unknown glossary term {slug!r} in {path}")
-        return f'<a class="glossary-term" href="/glossary/{slug}/" data-glossary="{slug}">{md(term["title"])}</a>'
+        label = match.group(2) or term["title"]
+        depth = len(path.relative_to(DOCS).parent.parts)
+        relative = "../" * depth + f"glossary/{slug}/"
+        return f'<a class="glossary-term" href="{relative}" data-glossary="{slug}">{md(label)}</a>'
     rendered = pattern.sub(replace, original)
     if rendered != original:
         path.write_text(rendered, encoding="utf-8")

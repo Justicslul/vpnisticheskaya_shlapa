@@ -63,8 +63,35 @@ extra_css:
 extra_javascript:
   - scripts/appearance.js
   - scripts/glossary.js
+  - scripts/course-progress.js
+  - scripts/course-progress.js
 nav:
   - Главная: index.md
+  - Учебник:
+      - Маршрут обучения: course/index.md
+      - Как работает интернет:
+          - Раздел и цели: course/internet/index.md
+          - 1. Клиент и сервер: course/internet/01-client-server.md
+          - 2. Путь запроса: course/internet/02-request-path.md
+          - 3. DNS и домены: course/internet/03-dns.md
+          - 4. IP и маршрутизация: course/internet/04-ip-routing.md
+          - 5. TCP, UDP и порты: course/internet/05-transport.md
+          - 6. HTTP, TLS и CDN: course/internet/06-web-security-cdn.md
+      - Курс Remnawave: course/remnawave/index.md
+      - Remnawave — архитектура: course/remnawave/01-architecture.md
+      - Remnawave — сущности панели: course/remnawave/02-panel-entities.md
+      - Remnawave — Docker Compose: course/remnawave/03-installation-docker.md
+      - Remnawave — диагностика Node: course/remnawave/04-node-diagnostics.md
+      - Remnawave — JSON и маршрутизация: course/remnawave/05-json-routing.md
+      - Remnawave — транспорты: course/remnawave/06-protocols-transports.md
+      - Remnawave — пользователи: course/remnawave/07-users-subscriptions.md
+      - Remnawave — профили и Hosts: course/remnawave/08-profiles-hosts.md
+      - Remnawave — обновление и backup: course/remnawave/09-upgrades-backups.md
+      - Курс Termius: course/termius/index.md
+      - Termius — начало: course/termius/01-getting-started.md
+      - Termius — Host и безопасность: course/termius/02-host-and-security.md
+      - Termius — терминал: course/termius/03-terminal-basics.md
+      - Termius — Remnawave: course/termius/04-remnawave-operations.md
   - Glossary:
       - Обзор: glossary.md
       - Linux: glossary/linux.md
@@ -76,6 +103,7 @@ nav:
       - UDP: glossary/udp.md
       - Порт: glossary/port.md
       - TLS: glossary/tls.md
+      - HTTP: glossary/http.md
       - CDN: glossary/cdn.md
       - Origin: glossary/origin.md
       - Edge: glossary/edge.md

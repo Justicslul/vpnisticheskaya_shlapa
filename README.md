@@ -1,19 +1,25 @@
 # NETWORK LAB
 
-Material for MkDocs technical documentation demo. Existing architecture is retained; glossary pages and interactive data are generated from the single source `data/glossary.yml`.
+Material for MkDocs technical documentation. The site includes a staged beginner course, the specialized Remnawave and Termius courses, and an interactive glossary generated from `data/glossary.yml`.
 
-## Run
+## Run locally
 
 1. Install Python 3.10+.
-2. In PowerShell, run `py -m venv .venv` then `.venv\\Scripts\\activate`.
-3. Run `python -m pip install -r requirements.txt`.
-4. Double-click `start.bat`, or run `python scripts/build_glossary.py` followed by `python -m mkdocs serve`.
-5. Open http://127.0.0.1:8000. `stop.bat` stops the server on port 8000.
+2. In PowerShell, create and activate a virtual environment: `py -m venv .venv` and `.venv\\Scripts\\activate`.
+3. Install pinned dependencies: `python -m pip install -r requirements.txt`.
+4. Start the local site with `start.bat`, or run `python scripts/build_glossary.py` followed by `python -m mkdocs serve`.
+5. Open http://127.0.0.1:8000.
 
 ## Build
 
 Run `python scripts/build_glossary.py` then `python -m mkdocs build --strict`.
 
-Add or edit definitions in `data/glossary.yml`. Link a term in any Markdown page using `[[term:ip]]` (slug is case-insensitive). The generator replaces this component with an interactive internal link. Ordinary Markdown links are unchanged; external HTTP(S) links open in a new tab.
+## Course
 
-Dependencies are pinned in requirements.txt. Theme, search, syntax highlighting and Mermaid remain configured in MkDocs.
+Start with [the course roadmap](docs/course/index.md), then complete [How the Internet works](docs/course/internet/index.md). The Remnawave and Termius courses are separate paths. Lesson completion is saved locally in the browser only.
+
+Add or update glossary entries in `data/glossary.yml`. Markdown can link terms using `[[term:ip]]` or `[[term:routing|Маршрутизация]]`; run the glossary generator before building. Do not add credentials, private keys, subscription URLs, or production secrets to this public repository.
+
+## Publication
+
+The public Wiki is https://justicslul.github.io/network-lab/. GitHub Actions publishes updates pushed to `main`.
