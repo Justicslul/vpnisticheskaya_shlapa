@@ -5,7 +5,25 @@
 !!! info "Как устроена база"
     Некоторые специализированные курсы ещё пополняются. Текущий статус направлений и следующие темы указаны в [карте содержания проекта](https://github.com/Justicslul/vpnisticheskaya_shlapa/blob/main/CONTENT_PROGRESS.md). Здесь не выдаются короткие словарные определения за законченные runbook.
 
-## Начните обучение
+## Найти ответ по задаче
+
+<form class="nl-task-search" action="search/" method="get" role="search">
+  <label for="nl-query">Что нужно сделать?</label>
+  <div class="nl-task-search__row">
+    <input id="nl-query" type="search" name="q" placeholder="Например: нода не работает, посмотреть логи Docker" autocomplete="off">
+    <button type="submit">Найти</button>
+  </div>
+</form>
+
+### Частые инструкции
+
+- [Подключиться к VPS через Termius](guides/termius/connect-vps.md)
+- [Посмотреть логи Docker](guides/docker/view-logs.md)
+- [Добавить Node в Remnawave](guides/remnawave/add-node.md)
+- [Создать пользователя Remnawave](guides/remnawave/create-user.md)
+- [Разобраться, почему Node Offline](guides/remnawave/node-offline.md)
+
+## Разделы Wiki
 
 - [Маршрут обучения](course/index.md) — последовательность от сетевой основы к Linux, серверам, Docker и Remnawave.
 - [Как работает интернет](course/internet/index.md) — 15 уроков, включая адресацию, DNS, NAT, MTU и практику диагностики.

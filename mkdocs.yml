@@ -21,8 +21,9 @@ theme:
         name: Переключить на тёмную тему
   features:
     - navigation.instant
-    - navigation.tabs
     - navigation.sections
+    - navigation.path
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - search.suggest
@@ -66,52 +67,96 @@ extra_javascript:
   - scripts/appearance.js
   - scripts/glossary.js
   - scripts/course-progress.js
+  - scripts/task-search.js
 nav:
   - Главная: index.md
-  - Учебник:
-      - Маршрут обучения: course/index.md
-      - Как работает интернет:
-          - Раздел и цели: course/internet/index.md
-          - 1. Клиент и сервер: course/internet/01-client-server.md
-          - 2. Путь запроса: course/internet/02-request-path.md
-          - 3. DNS и домены: course/internet/03-dns.md
-          - 4. IP и маршрутизация: course/internet/04-ip-routing.md
-          - 5. TCP, UDP и порты: course/internet/05-transport.md
-          - 6. HTTP, TLS и CDN: course/internet/06-web-security-cdn.md
-          - 7. IPv4 и IPv6: course/internet/07-ipv4-ipv6.md
-          - 8. Публичные и частные IP: course/internet/08-public-private-ip.md
-          - 9. DHCP и типы адресов: course/internet/09-static-dynamic-ip.md
-          - 10. Доменные имена: course/internet/10-domains.md
-          - 11. DNS-записи: course/internet/11-dns-records.md
-          - 12. NAT и CGNAT: course/internet/12-nat.md
-          - 13. MTU и MSS: course/internet/13-mtu-mss.md
-          - 14. Ping и трассировка: course/internet/14-ping-traceroute-mtr.md
-          - 15. Практика диагностики: course/internet/15-network-troubleshooting-lab.md
-      - Курс Remnawave: course/remnawave/index.md
+  - Начало работы:
+      - Обзор: start/index.md
+      - Обзор инфраструктуры: start/infrastructure-overview.md
+      - Как устроена VPN-инфраструктура: start/vpn-architecture.md
+      - Основные компоненты: start/components.md
+      - С чего начать администрирование: start/first-steps.md
+      - Рекомендованный маршрут новичка: course/index.md
+  - Основы сетей:
+      - Обзор: course/internet/index.md
+      - Клиент и сервер: course/internet/01-client-server.md
+      - Путь запроса: course/internet/02-request-path.md
+      - IP, IPv4 и IPv6: course/internet/07-ipv4-ipv6.md
+      - Публичные и частные IP: course/internet/08-public-private-ip.md
+      - DHCP и типы адресов: course/internet/09-static-dynamic-ip.md
+      - DNS и домены: course/internet/03-dns.md
+      - Доменные имена: course/internet/10-domains.md
+      - DNS-записи: course/internet/11-dns-records.md
+      - Порты, TCP и UDP: course/internet/05-transport.md
+      - NAT: course/internet/12-nat.md
+      - HTTP, HTTPS, TLS: course/internet/06-web-security-cdn.md
+      - Маршрутизация: course/internet/04-ip-routing.md
+      - MTU и MSS: course/internet/13-mtu-mss.md
+      - Ping и трассировка: course/internet/14-ping-traceroute-mtr.md
+      - Комплексная проверка: course/internet/15-network-troubleshooting-lab.md
+  - Linux:
+      - Обзор: linux.md
       - Курс Linux: course/linux/index.md
-      - Linux — система и дистрибутивы: course/linux/01-system-and-distributions.md
-      - Linux — файловая система: course/linux/02-filesystem.md
-      - Linux — файлы и редакторы: course/linux/03-files-and-editors.md
-      - Linux — пользователи и права: course/linux/04-users-permissions.md
-      - Linux — пакеты, процессы, службы: course/linux/05-packages-processes-services.md
-      - Linux — журналы и ресурсы: course/linux/06-logs-and-resources.md
-      - Linux — сеть и firewall: course/linux/07-network-and-firewall.md
-      - Linux — обновления и backup: course/linux/08-updates-backups.md
-      - Remnawave — архитектура: course/remnawave/01-architecture.md
-      - Remnawave — сущности панели: course/remnawave/02-panel-entities.md
-      - Remnawave — Docker Compose: course/remnawave/03-installation-docker.md
-      - Remnawave — диагностика Node: course/remnawave/04-node-diagnostics.md
-      - Remnawave — JSON и маршрутизация: course/remnawave/05-json-routing.md
-      - Remnawave — транспорты: course/remnawave/06-protocols-transports.md
-      - Remnawave — пользователи: course/remnawave/07-users-subscriptions.md
-      - Remnawave — профили и Hosts: course/remnawave/08-profiles-hosts.md
-      - Remnawave — обновление и backup: course/remnawave/09-upgrades-backups.md
-      - Курс Termius: course/termius/index.md
-      - Termius — начало: course/termius/01-getting-started.md
-      - Termius — Host и безопасность: course/termius/02-host-and-security.md
-      - Termius — терминал: course/termius/03-terminal-basics.md
-      - Termius — Remnawave: course/termius/04-remnawave-operations.md
-  - Glossary:
+      - Проверить систему: course/linux/01-system-and-distributions.md
+      - Файловая система: course/linux/02-filesystem.md
+      - Файлы и редакторы: course/linux/03-files-and-editors.md
+      - Пользователи, права и sudo: course/linux/04-users-permissions.md
+      - Пакеты, процессы и systemd: course/linux/05-packages-processes-services.md
+      - Логи и ресурсы: course/linux/06-logs-and-resources.md
+      - Сеть и firewall: course/linux/07-network-and-firewall.md
+      - Обновление и backup: course/linux/08-updates-backups.md
+  - Termius:
+      - Обзор: course/termius/index.md
+      - SSH и удалённая оболочка: course/termius/01-getting-started.md
+      - Подключиться к VPS: guides/termius/connect-vps.md
+      - SSH-ключи и Host Key: course/termius/02-host-and-security.md
+      - Передать файл через SFTP: guides/termius/sftp-transfer.md
+      - Работа в терминале: course/termius/03-terminal-basics.md
+      - Обслуживание Remnawave через Termius: course/termius/04-remnawave-operations.md
+  - VPS и серверы:
+      - Обзор VPS: vps.md
+      - Проверить ресурсы: course/linux/06-logs-and-resources.md
+      - Сеть и firewall: course/linux/07-network-and-firewall.md
+      - Обновить систему и сохранить backup: course/linux/08-updates-backups.md
+  - Docker:
+      - Обзор: docker.md
+      - Посмотреть логи контейнера: guides/docker/view-logs.md
+      - Compose в Remnawave: course/remnawave/03-installation-docker.md
+  - Remnawave:
+      - Обзор: remnawave.md
+      - Узлы Node: nodes.md
+      - Курс Remnawave: course/remnawave/index.md
+      - Архитектура Panel и Node: course/remnawave/01-architecture.md
+      - Интерфейс и сущности: course/remnawave/02-panel-entities.md
+      - Установка панели: course/remnawave/03-installation-docker.md
+      - Проверить Node и Panel: course/remnawave/04-node-diagnostics.md
+      - Добавить и подключить Node: guides/remnawave/add-node.md
+      - Нода не работает (Node Offline): guides/remnawave/node-offline.md
+      - Создать пользователя: guides/remnawave/create-user.md
+      - Пользователи, подписки и лимиты: course/remnawave/07-users-subscriptions.md
+      - Hosts и Config Profiles: course/remnawave/08-profiles-hosts.md
+      - Xray JSON и маршрутизация: course/remnawave/05-json-routing.md
+      - Протоколы и транспорты: course/remnawave/06-protocols-transports.md
+      - Обновление и восстановление: course/remnawave/09-upgrades-backups.md
+  - Протоколы:
+      - Обзор: protocols.md
+      - TCP, UDP и порты: course/internet/05-transport.md
+      - VLESS, Reality, XHTTP и gRPC: course/remnawave/06-protocols-transports.md
+  - CDN и маршрутизация:
+      - CDN, Origin и Edge: cdn.md
+      - DNS и домены: course/internet/03-dns.md
+      - Правила Routing: course/remnawave/05-json-routing.md
+  - Диагностика:
+      - Обзор: diagnostics.md
+      - Нода не работает: guides/remnawave/node-offline.md
+      - Проверить сетевое соединение: course/internet/15-network-troubleshooting-lab.md
+      - Логи Docker: guides/docker/view-logs.md
+  - Безопасность и обслуживание:
+      - SSH-ключи: course/termius/02-host-and-security.md
+      - Пользователи, права и sudo: course/linux/04-users-permissions.md
+      - Firewall: course/linux/07-network-and-firewall.md
+      - Обновления и backup Remnawave: course/remnawave/09-upgrades-backups.md
+  - Словарь:
       - Обзор: glossary.md
       - Linux: glossary/linux.md
       - IP: glossary/ip.md
@@ -138,13 +183,6 @@ nav:
       - gRPC: glossary/grpc.md
       - Routing: glossary/routing.md
       - GeoIP: glossary/geoip.md
-  - Linux: linux.md
-  - Docker: docker.md
-  - Remnawave: remnawave.md
-  - Nodes: nodes.md
-  - Протоколы: protocols.md
-  - CDN: cdn.md
-  - Диагностика: diagnostics.md
 
 
 
