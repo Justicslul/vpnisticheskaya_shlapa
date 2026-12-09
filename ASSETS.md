@@ -6,5 +6,5 @@
 
 ## Персональная шапка JUSTICS
 
-- `docs/assets/images/justics-drow-logo.webp` — квадратный фрагмент предоставленного владельцем сайта изображения с Траксой; исходный арт не перерисовывался, файл оптимизирован для маленького логотипа (256 × 256, WebP).
+- `docs/assets/images/justics-drow-logo.webp` — квадратный фрагмент предоставленного владельцем сайта изображения с Траксой, кадрированный крупнее вокруг лица; исходный арт не перерисовывался, файл оптимизирован для шапки (256 × 256, WebP).
 - `docs/assets/fonts/PirataOne-Regular.ttf` — Pirata One, локальный шрифт с засечками в стиле blackletter для текстового wordmark JUSTICS. Источник: [Google Fonts, каталог Pirata One](https://github.com/google/fonts/tree/main/ofl/pirataone). Лицензия SIL Open Font License 1.1 прилагается в `docs/assets/fonts/OFL-Pirata-One.txt`.
