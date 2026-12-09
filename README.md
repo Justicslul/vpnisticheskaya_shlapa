@@ -1,4 +1,4 @@
-# NETWORK LAB
+# МОЙ НЕЕБИЧЕСКИЙ ГАЙД ПО ВПН ДЛЯ ДУРАЧКОВ
 
 Material for MkDocs technical documentation. The site includes a staged beginner course, the specialized Remnawave and Termius courses, and an interactive glossary generated from `data/glossary.yml`.
 
