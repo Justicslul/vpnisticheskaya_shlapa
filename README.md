@@ -22,4 +22,4 @@ Add or update glossary entries in `data/glossary.yml`. Markdown can link terms u
 
 ## Publication
 
-The public Wiki is https://justicslul.github.io/network-lab/. GitHub Actions publishes updates pushed to `main`.
+The public Wiki is https://justicslul.github.io/vpnisticheskaya_shlapa/. GitHub Actions publishes updates pushed to `main`.

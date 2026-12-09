@@ -2,7 +2,7 @@
 
 ## Где открыть Wiki
 
-Опубликованный сайт: https://justicslul.github.io/network-lab/
+Опубликованный сайт: https://justicslul.github.io/vpnisticheskaya_shlapa/
 
 ## Просмотр на рабочем компьютере
 
@@ -16,12 +16,12 @@
 
 1. Измените Markdown-файлы в папке `docs` (словарь редактируется в `data/glossary.yml`).
 2. Проверьте локально: `python scripts/build_glossary.py`, затем `python -m mkdocs serve`.
-3. После проверки отправьте изменения в ветку `main` репозитория https://github.com/Justicslul/network-lab.
+3. После проверки отправьте изменения в ветку `main` репозитория https://github.com/Justicslul/vpnisticheskaya_shlapa.
 4. GitHub Actions автоматически соберёт и опубликует сайт.
 
 ## Как проверить публикацию
 
-В репозитории откройте вкладку [Actions](https://github.com/Justicslul/network-lab/actions) и дождитесь зелёного статуса последнего запуска **Publish NETWORK LAB to GitHub Pages**. После этого откройте ссылку Pages. Публикация обычно занимает несколько минут.
+В репозитории откройте вкладку [Actions](https://github.com/Justicslul/vpnisticheskaya_shlapa/actions) и дождитесь зелёного статуса последнего запуска **Publish NETWORK LAB to GitHub Pages**. После этого откройте ссылку Pages. Публикация обычно занимает несколько минут.
 
 ## Если сайт не открывается
 
@@ -29,7 +29,7 @@
 
 ## Поделиться с напарником
 
-Отправьте ему ссылку https://justicslul.github.io/network-lab/. Публичный сайт откроется у него в обычном браузере без учётной записи GitHub.
+Отправьте ему ссылку https://justicslul.github.io/vpnisticheskaya_shlapa/. Публичный сайт откроется у него в обычном браузере без учётной записи GitHub.
 
 ## Что нельзя публиковать
 

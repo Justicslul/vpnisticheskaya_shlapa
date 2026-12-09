@@ -1,7 +1,7 @@
 # Отчёт о публикации NETWORK LAB
 
-- URL сайта: https://justicslul.github.io/network-lab/
-- URL репозитория: https://github.com/Justicslul/network-lab
+- URL сайта: https://justicslul.github.io/vpnisticheskaya_shlapa/
+- URL репозитория: https://github.com/Justicslul/vpnisticheskaya_shlapa
 - Ветка публикации: `main`.
 - Способ сборки: GitHub Actions workflow `.github/workflows/pages.yml`; генерация словаря, `python -m mkdocs build --strict`, публикация артефакта через GitHub Pages Actions.
 - Статус последней завершённой публикации: успешен (run 48289312783; build и deploy зелёные). Этот commit обновляет только документационные URL; для него запускается следующий автоматический run.
