@@ -8,7 +8,7 @@ Material for MkDocs technical documentation. The site includes a staged beginner
 2. In PowerShell, create and activate a virtual environment: `py -m venv .venv` and `.venv\\Scripts\\activate`.
 3. Install pinned dependencies: `python -m pip install -r requirements.txt`.
 4. Start the local site with `start.bat`, or run `python scripts/build_glossary.py` followed by `python -m mkdocs serve`.
-5. Open http://127.0.0.1:8000.
+5. Open https://justicslul.github.io/vpnisticheskaya_shlapa
 
 ## Build
 
