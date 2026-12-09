@@ -88,6 +88,15 @@ nav:
           - 14. Ping и трассировка: course/internet/14-ping-traceroute-mtr.md
           - 15. Практика диагностики: course/internet/15-network-troubleshooting-lab.md
       - Курс Remnawave: course/remnawave/index.md
+      - Курс Linux: course/linux/index.md
+      - Linux — система и дистрибутивы: course/linux/01-system-and-distributions.md
+      - Linux — файловая система: course/linux/02-filesystem.md
+      - Linux — файлы и редакторы: course/linux/03-files-and-editors.md
+      - Linux — пользователи и права: course/linux/04-users-permissions.md
+      - Linux — пакеты, процессы, службы: course/linux/05-packages-processes-services.md
+      - Linux — журналы и ресурсы: course/linux/06-logs-and-resources.md
+      - Linux — сеть и firewall: course/linux/07-network-and-firewall.md
+      - Linux — обновления и backup: course/linux/08-updates-backups.md
       - Remnawave — архитектура: course/remnawave/01-architecture.md
       - Remnawave — сущности панели: course/remnawave/02-panel-entities.md
       - Remnawave — Docker Compose: course/remnawave/03-installation-docker.md
