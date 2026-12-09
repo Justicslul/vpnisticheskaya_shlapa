@@ -36,3 +36,15 @@
 [data-md-color-scheme=default] .nl-intro{background:linear-gradient(120deg,rgba(250,249,253,.86),rgba(247,245,251,.82)),url('../assets/images/radiant-forest.webp') center/cover}
 [data-md-color-scheme=default] .nl-intro h2{color:#302c3d}
 [data-md-color-scheme=default] .nl-intro p{color:#565261}
+
+/* Keep the light theme legible over the coastal wallpaper. */
+[data-md-color-scheme=default] .md-sidebar--primary .md-sidebar__scrollwrap,
+[data-md-color-scheme=default] .md-sidebar--secondary .md-sidebar__scrollwrap{background-color:rgba(250,249,253,var(--nl-top-opacity,.95))!important}
+[data-md-color-scheme=default] .md-typeset .admonition,
+[data-md-color-scheme=default] .md-typeset details,
+[data-md-color-scheme=default] .md-typeset blockquote,
+[data-md-color-scheme=default] .md-typeset table:not([class]),
+[data-md-color-scheme=default] .md-typeset pre{background-color:rgba(250,249,253,.97)}
+[data-md-color-scheme=default] .nl-task-search{background-color:rgba(250,249,253,.96);border-color:#6849ae55}
+[data-md-color-scheme=default] .nl-task-search input{background:#fff;color:#302c3d;border-color:#514d5f55}
+[data-md-color-scheme=default] .nl-task-search input::placeholder{color:#6b6876}

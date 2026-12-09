@@ -91,7 +91,7 @@
     bg.style.filter = 'none';
     bg.style.setProperty('--wall-dim', `${Number(dark ? state.dimGraphite : state.dimLavender) / 100}`);
 
-    root.style.setProperty('--nl-page-overlay', dark ? 'rgba(23,23,29,.22)' : 'rgba(247,246,251,.16)');
+    root.style.setProperty('--nl-page-overlay', dark ? 'rgba(23,23,29,.22)' : 'rgba(247,246,251,.62)');
     root.style.setProperty('--nl-top-opacity', Number(state.navOpacity) / 100);
     root.style.setProperty('--nl-card-opacity', Number(state.cardOpacity) / 100);
     root.style.setProperty('--nl-accent', state.accent || '#a78bfa');
