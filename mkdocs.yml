@@ -1,0 +1,104 @@
+site_name: NETWORK LAB
+site_description: Техническая документационная платформа
+site_url: !ENV [SITE_URL, 'http://127.0.0.1:8000/']
+theme:
+  name: material
+  custom_dir: overrides
+  language: ru
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: Переключить на светлую тему
+    - scheme: default
+      primary: deep purple
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: Переключить на тёмную тему
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+  font:
+    text: Inter
+    code: JetBrains Mono
+plugins:
+  - search:
+      lang: ru
+  - mermaid2:
+      version: 10.9.1
+      arguments:
+        theme: dark
+        securityLevel: strict
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - scripts/appearance.js
+  - scripts/glossary.js
+nav:
+  - Главная: index.md
+  - Glossary:
+      - Обзор: glossary.md
+      - Linux: glossary/linux.md
+      - IP: glossary/ip.md
+      - DNS: glossary/dns.md
+      - VPS: glossary/vps.md
+      - SSH: glossary/ssh.md
+      - TCP: glossary/tcp.md
+      - UDP: glossary/udp.md
+      - Порт: glossary/port.md
+      - TLS: glossary/tls.md
+      - CDN: glossary/cdn.md
+      - Origin: glossary/origin.md
+      - Edge: glossary/edge.md
+      - Docker: glossary/docker.md
+      - Контейнер: glossary/container.md
+      - Remnawave: glossary/remnawave.md
+      - Node: glossary/node.md
+      - VLESS: glossary/vless.md
+      - Reality: glossary/reality.md
+      - XHTTP: glossary/xhttp.md
+      - gRPC: glossary/grpc.md
+      - Routing: glossary/routing.md
+      - GeoIP: glossary/geoip.md
+  - Linux: linux.md
+  - Docker: docker.md
+  - Remnawave: remnawave.md
+  - Nodes: nodes.md
+  - Протоколы: protocols.md
+  - CDN: cdn.md
+  - Диагностика: diagnostics.md
+
+
+
+
+
+

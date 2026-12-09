@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17171d" /><title>NETWORK LAB — Документация</title><link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="wallpaper" id="wallpaper"></div><div class="veil" id="veil"></div>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#home"><span class="brandmark">N</span><span>NETWORK <i>LAB</i></span></a>
+  <div class="workspace">ИНЖЕНЕРНАЯ ДОКУМЕНТАЦИЯ <span>⌄</span></div>
+  <button class="search-trigger" id="searchOpen"><span>⌕</span> Поиск по Wiki <kbd>⌘ K</kbd></button>
+  <div class="nav-label">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+  <nav class="nav">
+    <a class="nav-item active" href="#home"><span>⌂</span> Главная</a>
+    <div class="nav-label section-label">СЕТЕВАЯ ИНФРАСТРУКТУРА</div>
+    <a class="nav-item" href="#architecture"><span class="nav-icon">◫</span> Архитектура сети</a>
+    <a class="nav-item" href="#routing"><span class="nav-icon">⌁</span> Маршрутизация <span class="chev">⌄</span></a>
+    <a class="nav-child" href="#ospf">OSPF</a><a class="nav-child" href="#bgp">BGP</a>
+    <a class="nav-item" href="#switching"><span class="nav-icon">⇆</span> Коммутация</a>
+    <a class="nav-item" href="#security"><span class="nav-icon">⬡</span> Сетевая безопасность</a>
+    <div class="nav-label section-label">ПЛАТФОРМЫ</div>
+    <a class="nav-item" href="#linux"><span class="nav-icon">◈</span> Linux</a>
+    <a class="nav-item" href="#automation"><span class="nav-icon">⌘</span> Автоматизация</a>
+  </nav>
+  <div class="sidebar-bottom"><a class="nav-item" href="#settings" id="settingsOpen"><span>⚙</span> Настройки</a><div class="profile"><div class="avatar">AK</div><div><b>Алексей К.</b><small>Инженер сети</small></div><span class="dots">···</span></div></div>
+</aside>
+<main class="main" id="home">
+  <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="breadcrumbs">Документация <span>/</span> <b>Главная</b></div><div class="top-actions"><button class="icon-btn">◷</button><button class="icon-btn">◉</button><span class="top-avatar">AK</span></div></header>
+  <div class="content">
+    <div class="eyebrow"><span class="status-dot"></span> ВНУТРЕННЯЯ БАЗА ЗНАНИЙ <span class="eyebrow-sep">/</span> СЕТЕВЫЕ СИСТЕМЫ</div>
+    <h1>Инженерная документация<br />без лишнего шума<span class="accent">.</span></h1>
+    <p class="lead">Практические руководства по инфраструктуре, сетям и автоматизации.<br class="desktop-only" /> Знания команды — в одном месте, всегда под рукой.</p>
+    <div class="hero-search" id="heroSearch"><span>⌕</span><input id="heroInput" placeholder="Что вы хотите найти? Например, настройка OSPF" /><kbd>⌘ K</kbd><button id="heroSearchBtn">Найти →</button></div>
+    <div class="quick-links"><span>ПОПУЛЯРНОЕ</span><a href="#ospf">OSPF <b>↗</b></a><a href="#linux">Linux <b>↗</b></a><a href="#bgp">BGP <b>↗</b></a><a href="#automation">Ansible <b>↗</b></a></div>
+    <section class="section"><div class="section-heading"><div><div class="eyebrow small">НАВИГАЦИЯ</div><h2>Исследуйте документацию</h2></div><button class="text-link">Все разделы <span>→</span></button></div>
+      <div class="cards">
+        <a class="doc-card" href="#architecture"><div class="card-icon violet">⌘</div><span class="card-arrow">↗</span><h3>Сетевая инфраструктура</h3><p>Архитектура, протоколы маршрутизации и коммутация.</p><div class="card-foot"><span>12 статей</span><span>Обновлено 2 дня назад</span></div></a>
+        <a class="doc-card" href="#security"><div class="card-icon blue">⬡</div><span class="card-arrow">↗</span><h3>Безопасность</h3><p>Практики защиты, контроль доступа и аудит.</p><div class="card-foot"><span>8 статей</span><span>Обновлено вчера</span></div></a>
+        <a class="doc-card" href="#linux"><div class="card-icon green">◈</div><span class="card-arrow">↗</span><h3>Linux и платформы</h3><p>Эксплуатация серверов и системные инструменты.</p><div class="card-foot"><span>16 статей</span><span>Обновлено 5 дней назад</span></div></a>
+        <a class="doc-card" href="#automation"><div class="card-icon amber">⌁</div><span class="card-arrow">↗</span><h3>Автоматизация</h3><p>Ansible, скрипты и повторяемые рабочие процессы.</p><div class="card-foot"><span>9 статей</span><span>Обновлено неделю назад</span></div></a>
+      </div>
+    </section>
+    <section class="section lower-grid"><div><div class="section-heading"><div><div class="eyebrow small">СВЕЖЕЕ</div><h2>Недавно обновлено</h2></div><button class="text-link">История <span>→</span></button></div>
+      <div class="recent-list"><a href="#ospf"><span class="file-icon">≋</span><span><b>Настройка OSPF в корпоративной сети</b><small>Маршрутизация · 8 мин чтения</small></span><time>2 ч назад</time><span>↗</span></a><a href="#linux"><span class="file-icon">≋</span><span><b>Журналирование в Linux: systemd-journald</b><small>Linux · 6 мин чтения</small></span><time>Вчера</time><span>↗</span></a><a href="#security"><span class="file-icon">≋</span><span><b>Сегментация сети и VLAN</b><small>Безопасность · 11 мин чтения</small></span><time>3 дня назад</time><span>↗</span></a></div></div>
+      <aside class="tip-card"><div class="tip-icon">✳</div><div class="eyebrow small">ПОЛЕЗНО ЗНАТЬ</div><h3>Документация — часть инфраструктуры</h3><p>Добавьте заметку, решение инцидента или полезную команду. Так знания останутся доступными всей команде.</p><button class="tip-button">Как внести вклад <span>→</span></button></aside>
+    </section>
+    <footer><span>NETWORK LAB <span class="muted">· Инженерная база знаний</span></span><span>Последняя синхронизация: 4 минуты назад</span></footer>
+  </div>
+</main>
+<div class="overlay" id="overlay"></div>
+<dialog id="searchDialog" class="search-dialog"><div class="dialog-search"><span>⌕</span><input id="searchInput" autofocus placeholder="Поиск по документации..." /><kbd>ESC</kbd><button class="close-search" id="searchClose">×</button></div><div id="searchResults" class="search-results"><div class="result-hint">НАЧНИТЕ ВВОДИТЬ ЗАПРОС</div></div><div class="search-foot">↑↓ навигация <span>↵ открыть статью</span><span>ESC закрыть</span></div></dialog>
+<dialog id="settingsDialog" class="settings-dialog"><div class="settings-head"><div><div class="eyebrow small">ПЕРСОНАЛИЗАЦИЯ</div><h2>Настройки интерфейса</h2></div><button class="close-search" id="settingsClose">×</button></div><div class="settings-body"><aside class="settings-tabs"><button class="setting-tab active" data-tab="appearance">◐　Внешний вид</button><button class="setting-tab" data-tab="backgrounds">▧　Фоновые изображения</button><button class="setting-tab" data-tab="reading">≡　Чтение</button></aside><div class="settings-panel" id="settingsPanel"></div></div></dialog>
+<script src="app.js"></script>
+</body></html>

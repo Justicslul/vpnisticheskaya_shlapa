@@ -1,0 +1,29 @@
+# Python environments and generated output
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# MkDocs output and caches
+site/
+.cache/
+.mkdocs.pid
+*.log
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*secret*
+*credential*
+*.pem
+*.key
+*.p12
+*.pfx
