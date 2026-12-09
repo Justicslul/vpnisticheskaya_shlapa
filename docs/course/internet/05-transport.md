@@ -2,7 +2,7 @@
 
 ## Простыми словами
 
-IP помогает доставить пакет к компьютеру, но на одном компьютере одновременно работают браузер, почта, удалённое управление и другие программы. <a class="glossary-term" href="/glossary/port/" data-glossary="port">Порт</a> — номер конечной точки, который помогает операционной системе передать данные нужной программе. <a class="glossary-term" href="/glossary/tcp/" data-glossary="tcp">TCP</a> и <a class="glossary-term" href="/glossary/udp/" data-glossary="udp">UDP</a> — два распространённых способа обмена данными поверх IP.
+IP помогает доставить пакет к компьютеру, но на одном компьютере одновременно работают браузер, почта, удалённое управление и другие программы. <a class="glossary-term" href="../../glossary/port/" data-glossary="port">Порт</a> — номер конечной точки, который помогает операционной системе передать данные нужной программе. <a class="glossary-term" href="../../glossary/tcp/" data-glossary="tcp">TCP</a> и <a class="glossary-term" href="../../glossary/udp/" data-glossary="udp">UDP</a> — два распространённых способа обмена данными поверх IP.
 
 ## Почему сообщения делят на части
 

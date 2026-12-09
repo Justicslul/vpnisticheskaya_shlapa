@@ -21,4 +21,4 @@ printf '%s\\n' 'NETWORK LAB sample'
 
 ## Термин в тексте
 
-Пример связи со словарём: <a class="glossary-term" href="/glossary/ip/" data-glossary="ip">IP</a> и <a class="glossary-term" href="/glossary/dns/" data-glossary="dns">DNS</a>. При наведении появляется краткое пояснение, при нажатии — карточка со ссылкой на полную запись.
+Пример связи со словарём: <a class="glossary-term" href="glossary/ip/" data-glossary="ip">IP</a> и <a class="glossary-term" href="glossary/dns/" data-glossary="dns">DNS</a>. При наведении появляется краткое пояснение, при нажатии — карточка со ссылкой на полную запись.

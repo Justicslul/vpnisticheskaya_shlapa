@@ -66,7 +66,6 @@ extra_javascript:
   - scripts/appearance.js
   - scripts/glossary.js
   - scripts/course-progress.js
-  - scripts/course-progress.js
 nav:
   - Главная: index.md
   - Учебник:
@@ -79,6 +78,15 @@ nav:
           - 4. IP и маршрутизация: course/internet/04-ip-routing.md
           - 5. TCP, UDP и порты: course/internet/05-transport.md
           - 6. HTTP, TLS и CDN: course/internet/06-web-security-cdn.md
+          - 7. IPv4 и IPv6: course/internet/07-ipv4-ipv6.md
+          - 8. Публичные и частные IP: course/internet/08-public-private-ip.md
+          - 9. DHCP и типы адресов: course/internet/09-static-dynamic-ip.md
+          - 10. Доменные имена: course/internet/10-domains.md
+          - 11. DNS-записи: course/internet/11-dns-records.md
+          - 12. NAT и CGNAT: course/internet/12-nat.md
+          - 13. MTU и MSS: course/internet/13-mtu-mss.md
+          - 14. Ping и трассировка: course/internet/14-ping-traceroute-mtr.md
+          - 15. Практика диагностики: course/internet/15-network-troubleshooting-lab.md
       - Курс Remnawave: course/remnawave/index.md
       - Remnawave — архитектура: course/remnawave/01-architecture.md
       - Remnawave — сущности панели: course/remnawave/02-panel-entities.md
@@ -98,6 +106,8 @@ nav:
       - Обзор: glossary.md
       - Linux: glossary/linux.md
       - IP: glossary/ip.md
+      - IPv4: glossary/ipv4.md
+      - IPv6: glossary/ipv6.md
       - DNS: glossary/dns.md
       - VPS: glossary/vps.md
       - SSH: glossary/ssh.md

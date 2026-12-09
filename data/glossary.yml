@@ -1,6 +1,6 @@
 categories:
   - name: Сетевые основы
-    terms: [ip, dns, vps, ssh, tcp, udp, port, tls, http]
+    terms: [ip, ipv4, ipv6, dns, vps, ssh, tcp, udp, port, tls, http]
   - name: Linux
     terms: [linux, ssh]
   - name: Docker
@@ -16,6 +16,22 @@ categories:
   - name: Безопасность
     terms: [tls, ssh, reality]
 terms:
+  ipv4:
+    title: IPv4
+    aliases: [Internet Protocol version 4]
+    simple: Версия IP с адресами длиной 32 бита, например 192.0.2.14.
+    technical: IPv4 передаёт датаграммы между сетями по 32-битным адресам. Адрес часто записывают четырьмя десятичными октетами; маска или длина префикса определяет сетевую часть.
+    example: Адрес 192.0.2.14 находится в TEST-NET-1 и используется только как документационный пример.
+    related: [ip, ipv6, routing]
+    links: [{label: RFC 791 — Internet Protocol, url: https://www.rfc-editor.org/rfc/rfc791}, {label: RFC 5737 — IPv4 Documentation Networks, url: https://www.rfc-editor.org/rfc/rfc5737}]
+  ipv6:
+    title: IPv6
+    aliases: [Internet Protocol version 6]
+    simple: Версия IP с адресами длиной 128 бит, записываемыми шестнадцатеричными группами.
+    technical: IPv6 задаёт 128-битное адресное пространство и отдельный формат заголовка пакета. Сжатая запись может опускать ведущие нули и одну последовательность нулевых групп; глобальная доступность зависит от маршрута и фильтрации.
+    example: 2001:db8::14 — пример из зарезервированного документационного префикса RFC 3849.
+    related: [ip, ipv4, routing]
+    links: [{label: RFC 8200 — IPv6 Specification, url: https://www.rfc-editor.org/rfc/rfc8200}, {label: RFC 3849 — IPv6 Documentation Prefix, url: https://www.rfc-editor.org/rfc/rfc3849}]
   linux:
     title: Linux
     aliases: [GNU/Linux]
