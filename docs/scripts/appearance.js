@@ -1,15 +1,15 @@
 (() => {
-  const key = 'network-lab-appearance-v1';
+  const key = 'network-lab-appearance-v2';
   const defaults = {
     theme: 'graphite',
     darkWall: 'graphite-purple-sunset.webp',
     lightWall: 'lavender-light-coast.webp',
     uploads: {},
-    opacity: 92,
-    dimGraphite: 18,
-    dimLavender: 4,
-    cardOpacity: 82,
-    navOpacity: 84,
+    opacity: 65,
+    dimGraphite: 38,
+    dimLavender: 0,
+    cardOpacity: 90,
+    navOpacity: 95,
     position: 'center',
     enabled: true,
     accent: '#a78bfa'
