@@ -143,14 +143,19 @@ nav:
       - Обзор: protocols.md
       - TCP, UDP и порты: course/internet/05-transport.md
       - VLESS, Reality, XHTTP и gRPC: course/remnawave/06-protocols-transports.md
+      - XHTTP и REALITY подробно: course/remnawave/10-xhttp-reality.md
   - CDN и маршрутизация:
       - CDN, Origin и Edge: cdn.md
+      - Домен, DNS и TLS: course/cdn/domain-origin-tls.md
+      - Кэширование и защита Origin: course/cdn/cache-and-origin.md
+      - Диагностика CDN: course/cdn/troubleshooting.md
       - DNS и домены: course/internet/03-dns.md
       - Правила Routing: course/remnawave/05-json-routing.md
   - Диагностика:
       - Обзор: diagnostics.md
       - Нода не работает: guides/remnawave/node-offline.md
       - Проверить сетевое соединение: course/internet/15-network-troubleshooting-lab.md
+      - Белые списки и проверка доступности: course/internet/17-allowlists-and-field-observations.md
       - Логи Docker: guides/docker/view-logs.md
   - Безопасность и обслуживание:
       - SSH-ключи: course/termius/02-host-and-security.md
