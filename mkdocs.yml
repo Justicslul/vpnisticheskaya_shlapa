@@ -94,6 +94,7 @@ nav:
       - MTU и MSS: course/internet/13-mtu-mss.md
       - Ping и трассировка: course/internet/14-ping-traceroute-mtr.md
       - Комплексная проверка: course/internet/15-network-troubleshooting-lab.md
+      - Сетевые ограничения и доступность собственного сервиса: course/internet/16-network-reachability.md
   - Linux:
       - Обзор: linux.md
       - Курс Linux: course/linux/index.md
