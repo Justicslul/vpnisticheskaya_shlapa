@@ -1,4 +1,4 @@
-# Отчёт о публикации NETWORK LAB
+# Отчёт о публикации
 
 - URL сайта: https://justicslul.github.io/vpnisticheskaya_shlapa/
 - URL репозитория: https://github.com/Justicslul/vpnisticheskaya_shlapa
